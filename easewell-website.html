@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Easewell – Natural Stress Relief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #4a6741;
+    --green-light: #6b8f62;
+    --green-pale: #e8efe6;
+    --cream: #f5f0e8;
+    --cream-dark: #ede6d6;
+    --gold: #c9a96e;
+    --gold-light: #e8d5b0;
+    --text: #2c2c2c;
+    --text-light: #6b6b6b;
+    --white: #fdfcfa;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 20px 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(253,252,250,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,169,110,0.2);
+    transition: all 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 500; letter-spacing: 4px;
+    color: var(--green); text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 40px; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--text); font-size: 13px;
+    letter-spacing: 1.5px; text-transform: uppercase; font-weight: 400;
+    opacity: 0.7; transition: opacity 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; color: var(--green); }
+  .nav-cta {
+    background: var(--green); color: white !important;
+    padding: 10px 24px !important; border-radius: 100px;
+    opacity: 1 !important; font-weight: 500 !important;
+  }
+  .nav-cta:hover { background: var(--green-light) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--cream) 0%, var(--white) 50%, var(--green-pale) 100%);
+    display: flex; align-items: center;
+    padding: 120px 60px 80px;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(74,103,65,0.08) 0%, transparent 70%);
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: -100px; left: 20%;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,169,110,0.1) 0%, transparent 70%);
+  }
+  .hero-content {
+    max-width: 600px; z-index: 1;
+    animation: fadeUp 1s ease both;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--green-pale); color: var(--green);
+    padding: 6px 16px; border-radius: 100px;
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 32px;
+  }
+  .hero-tag span { width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(52px, 7vw, 88px); font-weight: 300; line-height: 1.05;
+    letter-spacing: -1px; margin-bottom: 28px; color: var(--text);
+  }
+  .hero h1 em { font-style: italic; color: var(--green); }
+  .hero p {
+    font-size: 17px; line-height: 1.75; color: var(--text-light);
+    max-width: 480px; margin-bottom: 48px; font-weight: 300;
+  }
+  .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--green); color: white;
+    padding: 16px 36px; border-radius: 100px;
+    font-size: 14px; letter-spacing: 1px; text-transform: uppercase;
+    font-weight: 500; text-decoration: none; border: none; cursor: pointer;
+    transition: all 0.3s; display: inline-block;
+  }
+  .btn-primary:hover { background: var(--green-light); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(74,103,65,0.3); }
+  .btn-ghost {
+    background: transparent; color: var(--green);
+    padding: 16px 36px; border-radius: 100px;
+    font-size: 14px; letter-spacing: 1px; text-transform: uppercase;
+    font-weight: 500; text-decoration: none; border: 1.5px solid var(--green);
+    cursor: pointer; transition: all 0.3s; display: inline-block;
+  }
+  .btn-ghost:hover { background: var(--green); color: white; transform: translateY(-2px); }
+
+  .hero-visual {
+    position: absolute; right: 0; top: 50%; transform: translateY(-50%);
+    width: 48%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-img-wrap {
+    position: relative; width: 100%; height: 80vh;
+    animation: floatIn 1.2s ease 0.3s both;
+  }
+  .hero-img-main {
+    width: 380px; height: 520px; object-fit: cover;
+    border-radius: 220px 220px 180px 180px;
+    position: absolute; right: 80px; top: 50%; transform: translateY(-50%);
+    box-shadow: 0 40px 100px rgba(0,0,0,0.15);
+  }
+  .hero-img-accent {
+    width: 200px; height: 260px; object-fit: cover;
+    border-radius: 120px; position: absolute; left: 40px; bottom: 20%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    border: 4px solid white;
+  }
+  .hero-badge {
+    position: absolute; right: 60px; top: 25%;
+    background: white; border-radius: 20px; padding: 16px 20px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+    display: flex; align-items: center; gap: 12px;
+    animation: floatBadge 3s ease-in-out infinite;
+  }
+  .hero-badge-icon { font-size: 28px; }
+  .hero-badge-text { font-size: 12px; color: var(--text-light); line-height: 1.4; }
+  .hero-badge-text strong { display: block; color: var(--text); font-size: 14px; }
+
+  /* ── MARQUEE ── */
+  .marquee-strip {
+    background: var(--green); overflow: hidden; padding: 18px 0;
+    display: flex; gap: 0;
+  }
+  .marquee-inner {
+    display: flex; gap: 0; white-space: nowrap;
+    animation: marquee 20s linear infinite;
+  }
+  .marquee-item {
+    color: rgba(255,255,255,0.85); font-size: 13px;
+    letter-spacing: 2px; text-transform: uppercase; padding: 0 40px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .marquee-item::after { content: '✦'; opacity: 0.5; }
+
+  /* ── ABOUT ── */
+  .about {
+    padding: 140px 60px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 100px;
+    align-items: center;
+  }
+  .about-img-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative;
+  }
+  .about-img-grid img {
+    width: 100%; border-radius: 16px; object-fit: cover;
+  }
+  .about-img-grid img:first-child {
+    height: 320px; grid-column: 1 / -1;
+  }
+  .about-img-grid img:nth-child(2),
+  .about-img-grid img:nth-child(3) { height: 220px; }
+  .section-label {
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; margin-bottom: 16px;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 54px); font-weight: 300; line-height: 1.15;
+    margin-bottom: 28px;
+  }
+  .section-title em { font-style: italic; color: var(--green); }
+  .about p {
+    font-size: 16px; line-height: 1.8; color: var(--text-light);
+    margin-bottom: 20px; font-weight: 300;
+  }
+  .stat-row { display: flex; gap: 48px; margin-top: 40px; }
+  .stat h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px; font-weight: 300; color: var(--green);
+    line-height: 1;
+  }
+  .stat p { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+
+  /* ── PRODUCTS ── */
+  .products {
+    padding: 120px 60px;
+    background: var(--cream);
+  }
+  .products-header { text-align: center; max-width: 600px; margin: 0 auto 80px; }
+  .products-header p { color: var(--text-light); font-size: 16px; line-height: 1.7; font-weight: 300; margin-top: 20px; }
+
+  .product-tabs {
+    display: flex; gap: 8px; justify-content: center; margin-bottom: 60px; flex-wrap: wrap;
+  }
+  .tab-btn {
+    padding: 10px 28px; border-radius: 100px; border: 1.5px solid var(--cream-dark);
+    background: transparent; font-size: 13px; letter-spacing: 1px;
+    cursor: pointer; transition: all 0.3s; font-family: 'DM Sans', sans-serif;
+    color: var(--text-light); text-transform: uppercase;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    background: var(--green); color: white; border-color: var(--green);
+  }
+
+  .product-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .product-card {
+    background: white; border-radius: 24px; overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  .product-card:hover { transform: translateY(-8px); box-shadow: 0 32px 80px rgba(0,0,0,0.1); }
+  .product-img {
+    width: 100%; height: 360px; object-fit: cover;
+    transition: transform 0.5s;
+  }
+  .product-card:hover .product-img { transform: scale(1.04); }
+  .product-info { padding: 28px; }
+  .product-category {
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 8px;
+  }
+  .product-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 400; margin-bottom: 10px;
+  }
+  .product-desc { font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 20px; }
+  .product-footer { display: flex; align-items: center; justify-content: space-between; }
+  .product-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 300; color: var(--green);
+  }
+  .product-btn {
+    background: var(--green-pale); color: var(--green);
+    padding: 10px 20px; border-radius: 100px; font-size: 12px;
+    letter-spacing: 1px; text-transform: uppercase; font-weight: 500;
+    border: none; cursor: pointer; transition: all 0.3s;
+  }
+  .product-btn:hover { background: var(--green); color: white; }
+
+  /* ── INGREDIENTS ── */
+  .ingredients {
+    padding: 140px 60px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+  }
+  .ingredient-list { margin-top: 40px; }
+  .ingredient-item {
+    display: flex; align-items: flex-start; gap: 20px;
+    padding: 24px 0; border-bottom: 1px solid var(--cream-dark);
+    transition: all 0.3s;
+  }
+  .ingredient-item:last-child { border-bottom: none; }
+  .ingredient-icon {
+    width: 48px; height: 48px; border-radius: 14px;
+    background: var(--green-pale); display: flex; align-items: center;
+    justify-content: center; font-size: 22px; flex-shrink: 0;
+  }
+  .ingredient-text h4 { font-size: 16px; font-weight: 500; margin-bottom: 6px; }
+  .ingredient-text p { font-size: 14px; color: var(--text-light); line-height: 1.6; }
+
+  .ing-visual { position: relative; }
+  .ing-visual img {
+    width: 100%; border-radius: 24px; object-fit: cover; height: 600px;
+  }
+  .ing-badge {
+    position: absolute; bottom: -24px; right: -24px;
+    background: var(--green); color: white;
+    width: 140px; height: 140px; border-radius: 50%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; box-shadow: 0 20px 60px rgba(74,103,65,0.4);
+  }
+  .ing-badge .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px; font-weight: 300; line-height: 1;
+  }
+  .ing-badge .lbl { font-size: 11px; letter-spacing: 1px; opacity: 0.8; }
+
+  /* ── HOW IT WORKS ── */
+  .how {
+    padding: 120px 60px; background: var(--cream);
+    text-align: center;
+  }
+  .how-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px;
+    max-width: 900px; margin: 80px auto 0;
+  }
+  .how-step { position: relative; padding: 40px 32px; }
+  .how-step::after {
+    content: '→';
+    position: absolute; right: -28px; top: 44px;
+    font-size: 24px; color: var(--gold);
+  }
+  .how-step:last-child::after { display: none; }
+  .step-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px; font-weight: 300; color: var(--green-pale);
+    line-height: 1; margin-bottom: 12px;
+  }
+  .how-step h3 { font-size: 18px; font-weight: 500; margin-bottom: 12px; }
+  .how-step p { font-size: 14px; color: var(--text-light); line-height: 1.7; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    padding: 140px 60px;
+    background: var(--green);
+    position: relative; overflow: hidden;
+  }
+  .testimonials::before {
+    content: '"';
+    position: absolute; top: -40px; left: 40px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 400px; color: rgba(255,255,255,0.03); line-height: 1;
+    pointer-events: none;
+  }
+  .testimonials .section-label { color: var(--gold-light); }
+  .testimonials .section-title { color: white; text-align: center; margin-bottom: 80px; }
+  .testimonials .section-title em { color: var(--gold-light); }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .testi-card {
+    background: rgba(255,255,255,0.08); border-radius: 20px;
+    padding: 36px; border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+  }
+  .testi-stars { color: var(--gold-light); font-size: 16px; margin-bottom: 20px; letter-spacing: 2px; }
+  .testi-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 300; color: white; line-height: 1.6;
+    margin-bottom: 24px; font-style: italic;
+  }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--gold); display: flex; align-items: center;
+    justify-content: center; font-weight: 600; color: white; font-size: 16px;
+  }
+  .testi-name { font-size: 14px; font-weight: 500; color: white; }
+  .testi-role { font-size: 12px; color: rgba(255,255,255,0.6); }
+
+  /* ── BUNDLE ── */
+  .bundle {
+    padding: 140px 60px; text-align: center;
+    background: linear-gradient(180deg, var(--white) 0%, var(--cream) 100%);
+  }
+  .bundle-card {
+    max-width: 800px; margin: 60px auto 0;
+    background: var(--green); border-radius: 32px;
+    padding: 64px; position: relative; overflow: hidden;
+  }
+  .bundle-card::before {
+    content: '';
+    position: absolute; top: -100px; right: -100px;
+    width: 400px; height: 400px; border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .bundle-card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px; font-weight: 300; color: white; margin-bottom: 16px;
+  }
+  .bundle-card h2 em { font-style: italic; color: var(--gold-light); }
+  .bundle-card p { color: rgba(255,255,255,0.75); font-size: 16px; line-height: 1.7; max-width: 500px; margin: 0 auto 40px; }
+  .bundle-items {
+    display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px;
+  }
+  .bundle-item {
+    background: rgba(255,255,255,0.12); border-radius: 14px;
+    padding: 14px 20px; color: white; font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .bundle-price {
+    display: flex; align-items: baseline; justify-content: center; gap: 16px; margin-bottom: 32px;
+  }
+  .bundle-price .price-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px; font-weight: 300; color: white;
+  }
+  .bundle-price .price-old {
+    font-size: 20px; color: rgba(255,255,255,0.5);
+    text-decoration: line-through;
+  }
+  .btn-gold {
+    background: var(--gold); color: white;
+    padding: 18px 48px; border-radius: 100px; font-size: 14px;
+    letter-spacing: 1.5px; text-transform: uppercase; font-weight: 500;
+    border: none; cursor: pointer; transition: all 0.3s; text-decoration: none;
+    display: inline-block;
+  }
+  .btn-gold:hover { background: #b8904a; transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,169,110,0.4); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #1a2218; padding: 80px 60px 40px;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px;
+    padding-bottom: 60px; border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .footer-brand .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; font-weight: 500; letter-spacing: 4px;
+    color: var(--gold-light); display: block; margin-bottom: 20px;
+  }
+  .footer-brand p {
+    font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.8; max-width: 260px;
+  }
+  .footer-col h4 {
+    font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
+    color: var(--gold-light); margin-bottom: 20px; font-weight: 500;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 12px; }
+  .footer-col a {
+    color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px;
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: white; }
+  .footer-bottom {
+    padding-top: 32px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 13px; }
+  .social-links { display: flex; gap: 16px; }
+  .social-links a {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px;
+    transition: all 0.3s;
+  }
+  .social-links a:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes floatIn {
+    from { opacity: 0; transform: translateY(-30px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes floatBadge {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+    z-index: 1000; align-items: center; justify-content: center;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: white; border-radius: 28px; max-width: 500px; width: 90%;
+    padding: 48px; position: relative;
+    animation: fadeUp 0.3s ease;
+  }
+  .modal-close {
+    position: absolute; top: 20px; right: 20px;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--cream); border: none; cursor: pointer; font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .modal h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px; font-weight: 400; margin-bottom: 8px;
+  }
+  .modal-cat { color: var(--gold); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; }
+  .modal p { font-size: 15px; color: var(--text-light); line-height: 1.7; margin-bottom: 24px; }
+  .modal-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 300; color: var(--green); margin-bottom: 32px;
+  }
+
+  /* Cart button */
+  .cart-btn {
+    position: fixed; bottom: 32px; right: 32px; z-index: 99;
+    background: var(--green); color: white;
+    width: 60px; height: 60px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; cursor: pointer; box-shadow: 0 8px 32px rgba(74,103,65,0.4);
+    transition: all 0.3s; border: none;
+  }
+  .cart-btn:hover { transform: scale(1.1); }
+  .cart-count {
+    position: absolute; top: 0; right: 0;
+    background: var(--gold); width: 22px; height: 22px; border-radius: 50%;
+    font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 110px; right: 32px; z-index: 999;
+    background: var(--text); color: white;
+    padding: 14px 24px; border-radius: 12px; font-size: 14px;
+    opacity: 0; transform: translateY(20px);
+    transition: all 0.3s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hero { padding: 100px 24px 60px; flex-direction: column; }
+    .hero-visual { display: none; }
+    .about, .ingredients { grid-template-columns: 1fr; padding: 80px 24px; }
+    .product-grid { grid-template-columns: 1fr; padding: 0 24px; }
+    .products, .how, .bundle, .testimonials { padding: 80px 24px; }
+    .testi-grid, .how-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; padding: 40px 0; gap: 32px; }
+    footer { padding: 60px 24px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">EASEWELL</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#ingredients">Ingredients</a></li>
+    <li><a href="#shop" class="nav-cta">Shop Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-tag"><span></span> Natural Stress Relief</div>
+    <h1>Find Your<br><em>Calm,</em><br>Every Day.</h1>
+    <p>Easewell combines the wisdom of nature with modern wellness science to create simple, delicious stress-relief products for your daily routine.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">Explore Products</a>
+      <a href="#about" class="btn-ghost">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1571167366136-b57e07161a37?w=800&q=80" alt="Calm Chocolate" class="hero-img-main">
+      <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80" alt="Wellness" class="hero-img-accent">
+      <div class="hero-badge">
+        <div class="hero-badge-icon">🌿</div>
+        <div class="hero-badge-text">
+          <strong>100% Natural</strong>
+          No artificial additives
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span class="marquee-item">Calm Chocolate</span>
+    <span class="marquee-item">Stress Relief</span>
+    <span class="marquee-item">Natural Wellness</span>
+    <span class="marquee-item">Calm Mix</span>
+    <span class="marquee-item">Aromatherapy</span>
+    <span class="marquee-item">Relax & Unwind</span>
+    <span class="marquee-item">Calm Candle</span>
+    <span class="marquee-item">Daily Rituals</span>
+    <span class="marquee-item">Calm Chocolate</span>
+    <span class="marquee-item">Stress Relief</span>
+    <span class="marquee-item">Natural Wellness</span>
+    <span class="marquee-item">Calm Mix</span>
+    <span class="marquee-item">Aromatherapy</span>
+    <span class="marquee-item">Relax & Unwind</span>
+    <span class="marquee-item">Calm Candle</span>
+    <span class="marquee-item">Daily Rituals</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-img-grid">
+    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Wellness lifestyle">
+    <img src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=400&q=80" alt="Natural ingredients">
+    <img src="https://images.unsplash.com/photo-1603561596112-0a132b757442?w=400&q=80" alt="Calm routine">
+  </div>
+  <div>
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title">Wellness Made<br><em>Simple & Delicious</em></h2>
+    <p>Modern life has made stress an everyday companion. Easewell was born from a simple belief: relief shouldn't require a prescription or a complicated routine.</p>
+    <p>We craft natural, non-medical stress-relief products that taste good, work gently, and fit seamlessly into your day — from morning rituals to winding down at night.</p>
+    <div class="stat-row">
+      <div class="stat"><h3>100%</h3><p>Natural Ingredients</p></div>
+      <div class="stat"><h3>3+</h3><p>Product Lines</p></div>
+      <div class="stat"><h3>Zero</h3><p>Artificial Additives</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products reveal" id="products">
+  <div class="products-header">
+    <div class="section-label">Our Collection</div>
+    <h2 class="section-title">Stress Relief for<br><em>Every Moment</em></h2>
+    <p>Three product lines crafted for different moments of your day — morning, midday, and evening.</p>
+  </div>
+
+  <div class="product-tabs">
+    <button class="tab-btn active" onclick="filterProducts('all')">All Products</button>
+    <button class="tab-btn" onclick="filterProducts('chocolate')">Calm Chocolate</button>
+    <button class="tab-btn" onclick="filterProducts('mix')">Calm Mix</button>
+    <button class="tab-btn" onclick="filterProducts('candle')">Calm Candle</button>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+
+    <div class="product-card" data-cat="chocolate" onclick="openModal('calm-choc-orig')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=800&q=80" class="product-img" alt="Calm Chocolate Original">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Chocolate</div>
+        <div class="product-name">Original Dark</div>
+        <div class="product-desc">70% cacao dark chocolate with calming adaptogens. Pure, smooth, and deeply satisfying.</div>
+        <div class="product-footer">
+          <div class="product-price">₹399</div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Chocolate Original')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="chocolate" onclick="openModal('calm-choc-almond')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1553452118-621e1f860f43?w=800&q=80" class="product-img" alt="Calm Chocolate Almond">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Chocolate</div>
+        <div class="product-name">Almond</div>
+        <div class="product-desc">70% dark chocolate with whole roasted almonds. A satisfying crunch in every bite.</div>
+        <div class="product-footer">
+          <div class="product-price">₹449</div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Chocolate Almond')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="chocolate" onclick="openModal('calm-choc-cranberry')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?w=800&q=80" class="product-img" alt="Calm Chocolate Cranberry">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Chocolate</div>
+        <div class="product-name">Cranberry</div>
+        <div class="product-desc">Dark chocolate meets tart dried cranberry. Antioxidant-rich and mood-lifting.</div>
+        <div class="product-footer">
+          <div class="product-price">₹449</div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Chocolate Cranberry')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="mix" onclick="openModal('calm-mix')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&q=80" class="product-img" alt="Calm Mix">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Mix</div>
+        <div class="product-name">Daily Calm Formula</div>
+        <div class="product-desc">Ashwagandha · L-Theanine · Magnesium · Chamomile. Dissolve in water anytime, anywhere.</div>
+        <div class="product-footer">
+          <div class="product-price">₹299 <span style="font-size:14px;color:var(--text-light)">/sachet</span></div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Mix Sachet')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="candle" onclick="openModal('calm-candle-sleep')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1599492077047-28d6b9a96a04?w=800&q=80" class="product-img" alt="Calm Candle Sleep">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Candle</div>
+        <div class="product-name">Sleep – Lavender</div>
+        <div class="product-desc">Aromatherapy candle with pure lavender. Wind down beautifully every evening.</div>
+        <div class="product-footer">
+          <div class="product-price">₹699</div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Candle Sleep')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="candle" onclick="openModal('calm-candle-stress')">
+      <div style="overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&q=80" class="product-img" alt="Calm Candle Stress Relief">
+      </div>
+      <div class="product-info">
+        <div class="product-category">Calm Candle</div>
+        <div class="product-name">Stress Relief – Sandalwood</div>
+        <div class="product-desc">100% natural soy wax with grounding sandalwood. Create your calm sanctuary.</div>
+        <div class="product-footer">
+          <div class="product-price">₹699</div>
+          <button class="product-btn" onclick="addToCart(event,'Calm Candle Sandalwood')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients reveal" id="ingredients">
+  <div>
+    <div class="section-label">What's Inside</div>
+    <h2 class="section-title">Ingredients That<br><em>Actually Work</em></h2>
+    <p style="color:var(--text-light);font-size:16px;line-height:1.8;margin-bottom:0;font-weight:300">Every Easewell product is formulated with ingredients backed by science and trusted by tradition.</p>
+    <div class="ingredient-list">
+      <div class="ingredient-item">
+        <div class="ingredient-icon">🌿</div>
+        <div class="ingredient-text">
+          <h4>Ashwagandha</h4>
+          <p>Ancient adaptogen that reduces cortisol levels and supports the body's stress response naturally.</p>
+        </div>
+      </div>
+      <div class="ingredient-item">
+        <div class="ingredient-icon">🍵</div>
+        <div class="ingredient-text">
+          <h4>L-Theanine</h4>
+          <p>Found in green tea, promotes calm focus without drowsiness. Pairs perfectly with your routine.</p>
+        </div>
+      </div>
+      <div class="ingredient-item">
+        <div class="ingredient-icon">⚡</div>
+        <div class="ingredient-text">
+          <h4>Magnesium</h4>
+          <p>Essential mineral that relaxes muscles, eases tension headaches, and supports restful sleep.</p>
+        </div>
+      </div>
+      <div class="ingredient-item">
+        <div class="ingredient-icon">🌸</div>
+        <div class="ingredient-text">
+          <h4>Chamomile</h4>
+          <p>Beloved for centuries for its calming properties. Gentle and effective for everyday anxiety.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ing-visual">
+    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80" alt="Natural ingredients">
+    <div class="ing-badge">
+      <div class="num">4+</div>
+      <div class="lbl">Active Herbs</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how reveal">
+  <div class="section-label" style="text-align:center">How It Works</div>
+  <h2 class="section-title" style="text-align:center">Your Daily<br><em>Calm Ritual</em></h2>
+  <div class="how-grid">
+    <div class="how-step">
+      <div class="step-num">01</div>
+      <h3>Choose Your Calm</h3>
+      <p>Pick the product that fits your moment — chocolate for a treat, mix for a drink, candle for your space.</p>
+    </div>
+    <div class="how-step">
+      <div class="step-num">02</div>
+      <h3>Make It a Ritual</h3>
+      <p>Incorporate Easewell into your existing routine. Morning, midday break, or evening wind-down.</p>
+    </div>
+    <div class="how-step">
+      <div class="step-num">03</div>
+      <h3>Feel the Difference</h3>
+      <p>Natural adaptogens work gently over time. Most people notice a calmer baseline within 2 weeks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials reveal">
+  <div style="text-align:center">
+    <div class="section-label" style="text-align:center">What People Say</div>
+    <h2 class="section-title" style="text-align:center">Real <em>Results,</em><br>Real People</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"The Calm Mix has become my non-negotiable morning ritual. I feel noticeably less anxious at work."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">P</div>
+        <div>
+          <div class="testi-name">Priya M.</div>
+          <div class="testi-role">Marketing Manager, Mumbai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"As a student, exam stress was destroying me. Easewell Calm Chocolate is my study desk staple now."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">R</div>
+        <div>
+          <div class="testi-name">Rahul S.</div>
+          <div class="testi-role">Engineering Student, Pune</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"I light the Calm Candle every evening and it instantly signals my brain to unwind. Pure magic."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div>
+          <div class="testi-name">Ananya K.</div>
+          <div class="testi-role">Graphic Designer, Bangalore</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUNDLE -->
+<section class="bundle reveal" id="shop">
+  <div class="section-label" style="text-align:center">Best Value</div>
+  <h2 class="section-title" style="text-align:center">Start Your Calm<br><em>Journey Today</em></h2>
+  <div class="bundle-card">
+    <h2>The <em>Calm Starter</em> Bundle</h2>
+    <p>Everything you need to build your stress-relief ritual. Our most popular combination, thoughtfully curated.</p>
+    <div class="bundle-items">
+      <div class="bundle-item">🍫 Calm Chocolate Original</div>
+      <div class="bundle-item">🌿 Calm Mix × 7 sachets</div>
+      <div class="bundle-item">🕯️ Calm Candle Sleep</div>
+    </div>
+    <div class="bundle-price">
+      <span class="price-old">₹1,597</span>
+      <span class="price-main">₹1,199</span>
+    </div>
+    <button class="btn-gold" onclick="addToCart(event,'Calm Starter Bundle')">Add Bundle to Cart</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo">EASEWELL</span>
+      <p>Natural stress-relief products for students, professionals, and anyone seeking daily calm. Simple. Effective. Delicious.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#products">Calm Chocolate</a></li>
+        <li><a href="#products">Calm Mix</a></li>
+        <li><a href="#products">Calm Candle</a></li>
+        <li><a href="#shop">Bundles</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Easewell. All rights reserved. Made with 🌿</p>
+    <div class="social-links">
+      <a href="#">ig</a>
+      <a href="#">fb</a>
+      <a href="#">yt</a>
+      <a href="#">tw</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART BUTTON -->
+<button class="cart-btn" onclick="toggleCart()">
+  🛒<span class="cart-count" id="cartCount">0</span>
+</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    <div class="modal-cat" id="mCat"></div>
+    <h2 id="mName"></h2>
+    <p id="mDesc"></p>
+    <div class="modal-price" id="mPrice"></div>
+    <button class="btn-primary" onclick="addToCartFromModal()" style="width:100%;text-align:center">Add to Cart</button>
+  </div>
+</div>
+
+<script>
+// Products data
+const products = {
+  'calm-choc-orig': {
+    cat: 'Calm Chocolate', name: 'Original Dark',
+    desc: 'Our signature 70% cacao dark chocolate infused with calming adaptogens. Each square delivers a moment of rich, smooth calm. Made with single-origin cacao and no artificial additives. 100g bar, approx. 10 servings.',
+    price: '₹399'
+  },
+  'calm-choc-almond': {
+    cat: 'Calm Chocolate', name: 'Almond',
+    desc: 'Dark 70% cacao meets whole roasted almonds for a satisfying, crunchy experience. Rich in magnesium naturally, with added calming botanicals. Perfect midday treat. 100g.',
+    price: '₹449'
+  },
+  'calm-choc-cranberry': {
+    cat: 'Calm Chocolate', name: 'Cranberry',
+    desc: 'Tart dried cranberries balance beautifully with our 70% dark cacao base. Antioxidant-rich, mood-lifting, and deeply satisfying. A treat your body will thank you for. 100g.',
+    price: '₹449'
+  },
+  'calm-mix': {
+    cat: 'Calm Mix', name: 'Daily Calm Formula',
+    desc: 'Our functional stress-relief powder with Ashwagandha, L-Theanine, Magnesium & Chamomile. Dissolve in water, juice, or your favourite drink. Flavourless and easy to incorporate daily. 5g per sachet.',
+    price: '₹299 / sachet'
+  },
+  'calm-candle-sleep': {
+    cat: 'Calm Candle', name: 'Sleep – Lavender',
+    desc: 'Pure lavender aromatherapy candle in a glass jar. 100% natural soy wax with a cotton wick. Creates the perfect pre-sleep atmosphere. Burn time: 40+ hours. Net wt: 7.5oz / 212g.',
+    price: '₹699'
+  },
+  'calm-candle-stress': {
+    cat: 'Calm Candle', name: 'Stress Relief – Sandalwood',
+    desc: 'Grounding sandalwood fragrance in 100% natural soy wax. Perfect for your workspace or living space. Promotes mental clarity and reduces ambient stress. Burn time: 40+ hours. Net wt: 7.5oz / 212g.',
+    price: '₹699'
+  }
+};
+
+let cartCount = 0;
+let currentProduct = null;
+
+function openModal(id) {
+  const p = products[id];
+  if (!p) return;
+  currentProduct = p;
+  document.getElementById('mCat').textContent = p.cat;
+  document.getElementById('mName').textContent = p.name;
+  document.getElementById('mDesc').textContent = p.desc;
+  document.getElementById('mPrice').textContent = p.price;
+  document.getElementById('modalOverlay').classList.add('open');
+}
+
+function closeModal(e) {
+  if (e.target === document.getElementById('modalOverlay'))
+    document.getElementById('modalOverlay').classList.remove('open');
+}
+function closeModalDirect() {
+  document.getElementById('modalOverlay').classList.remove('open');
+}
+
+function addToCartFromModal() {
+  if (currentProduct) {
+    cartCount++;
+    document.getElementById('cartCount').textContent = cartCount;
+    showToast(currentProduct.name + ' added to cart!');
+    closeModalDirect();
+  }
+}
+
+function addToCart(e, name) {
+  e.stopPropagation();
+  cartCount++;
+  document.getElementById('cartCount').textContent = cartCount;
+  showToast(name + ' added to cart!');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = '✓ ' + msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+function toggleCart() {
+  if (cartCount === 0) { showToast('Your cart is empty'); return; }
+  showToast(cartCount + ' item(s) in your cart');
+}
+
+function filterProducts(cat) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat)
+      card.style.display = '';
+    else
+      card.style.display = 'none';
+  });
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Navbar scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.boxShadow =
+    window.scrollY > 30 ? '0 4px 30px rgba(0,0,0,0.08)' : 'none';
+});
+</script>
+</body>
+</html>
